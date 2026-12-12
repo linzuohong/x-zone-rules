@@ -1,0 +1,7 @@
+{
+ "title": "电梯区员工守则 EP03",
+ "js": [
+  "episodes/ep03/js/world.js",
+  "episodes/ep03/js/main.js"
+ ]
+}

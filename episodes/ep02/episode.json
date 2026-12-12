@@ -1,0 +1,8 @@
+{
+ "title": "冰面区员工守则 EP02",
+ "js": [
+  "episodes/ep02/js/world.js",
+  "episodes/ep02/js/main.js",
+  "episodes/ep02/js/rest.js"
+ ]
+}

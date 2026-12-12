@@ -1,0 +1,10 @@
+{
+ "title": "失重电梯 · 电梯区员工守则 EP03",
+ "js": [
+  "episodes/ep03/js/world.js",
+  "episodes/ep03_v2/js/edl.js",
+  "episodes/ep03_v2/js/open.js",
+  "episodes/ep03_v2/js/story.js",
+  "episodes/ep03_v2/js/main.js"
+ ]
+}
